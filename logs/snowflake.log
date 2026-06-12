@@ -1,0 +1,21 @@
+2026-06-12 10:05:01,915 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 10:05:01,916 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 10:05:01,917 | ERROR | Erreur Snowflake: 'NoneType' object has no attribute 'find'
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 38, in <module>
+    conn = snowflake.connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\__init__.py", line 76, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\connection.py", line 706, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\connection.py", line 1153, in connect
+    self.__config(**kwargs)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\connection.py", line 1758, in __config
+    self._host = construct_hostname(kwargs.get("region"), self._account)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\util_text.py", line 324, in construct_hostname
+    if account.find(".") > 0 and _is_china_region(account.split(".")[1]):
+       ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'find'

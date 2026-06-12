@@ -1,0 +1,1108 @@
+2026-06-10 14:45:44,273 | INFO | Début Silver Pipeline
+2026-06-10 14:45:44,274 | ERROR | Erreur Silver Pipeline : expected string or bytes-like object, got 'NoneType'
+2026-06-10 15:00:17,620 | INFO | Début Silver Pipeline
+2026-06-10 15:00:17,652 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:00:17,686 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:00:17,708 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:00:17,716 | INFO | Total records Bronze : 1020
+2026-06-10 15:00:17,795 | ERROR | Erreur Silver Pipeline : unhashable type: 'dict'
+2026-06-10 15:05:24,356 | INFO | Début Silver Pipeline
+2026-06-10 15:05:24,376 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:05:24,405 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:05:24,423 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:05:24,429 | INFO | Total records Bronze : 1020
+2026-06-10 15:05:24,453 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:05:24,496 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:05:24,986 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-05-24.parquet
+2026-06-10 15:05:24,986 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:12:27,705 | INFO | Début Silver Pipeline
+2026-06-10 15:12:27,724 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:12:27,743 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:12:27,760 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:12:27,766 | INFO | Total records Bronze : 1020
+2026-06-10 15:12:27,794 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:12:27,835 | INFO | info brut: None
+2026-06-10 15:12:27,975 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:12:27,979 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:12:28,018 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:12:28,120 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-12-28.parquet
+2026-06-10 15:12:28,120 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:16:32,833 | INFO | Début Silver Pipeline
+2026-06-10 15:16:32,853 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:16:32,873 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:16:32,891 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:16:32,896 | INFO | Total records Bronze : 1020
+2026-06-10 15:16:32,922 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:16:32,934 | INFO | info brut: None
+2026-06-10 15:16:33,021 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:16:33,022 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:16:33,040 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:16:33,120 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-16-33.parquet
+2026-06-10 15:16:33,120 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:17:11,310 | INFO | Début Silver Pipeline
+2026-06-10 15:17:11,329 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:17:11,352 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:17:11,371 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:17:11,377 | INFO | Total records Bronze : 1020
+2026-06-10 15:17:11,407 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:17:11,418 | INFO | info brut: None
+2026-06-10 15:17:11,501 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:17:11,503 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:17:11,521 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:17:11,522 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:17:11,587 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-17-11.parquet
+2026-06-10 15:17:11,587 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:18:16,389 | INFO | Début Silver Pipeline
+2026-06-10 15:18:16,413 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:18:16,436 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:18:16,455 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:18:16,461 | INFO | Total records Bronze : 1020
+2026-06-10 15:18:16,488 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:18:16,500 | INFO | info brut: None
+2026-06-10 15:18:16,625 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:18:16,629 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:18:16,671 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:18:16,673 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:18:16,677 | INFO | valeurs manquantes brut: id                                    0
+symbol                                0
+name                                  0
+image                                 0
+current_price                         0
+market_cap                            0
+market_cap_rank                       0
+fully_diluted_valuation               0
+total_volume                          0
+high_24h                              9
+low_24h                               9
+price_change_24h                      9
+price_change_percentage_24h           9
+market_cap_change_24h                 9
+market_cap_change_percentage_24h      9
+circulating_supply                    0
+total_supply                          0
+max_supply                          407
+ath                                   0
+ath_change_percentage                 0
+ath_date                              0
+atl                                   0
+atl_change_percentage                 0
+atl_date                              0
+last_updated                          0
+dtype: int64
+2026-06-10 15:18:16,771 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-18-16.parquet
+2026-06-10 15:18:16,771 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:26:22,780 | INFO | Début Silver Pipeline
+2026-06-10 15:26:22,806 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:26:22,834 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:26:22,860 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:26:22,868 | INFO | Total records Bronze : 1020
+2026-06-10 15:26:22,916 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:26:22,955 | INFO | info brut: None
+2026-06-10 15:26:23,171 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:26:23,175 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:26:23,213 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:26:27,386 | ERROR | Erreur Silver Pipeline : Rectangle.set() got an unexpected keyword argument 'kde'
+2026-06-10 15:29:43,015 | INFO | Début Silver Pipeline
+2026-06-10 15:29:43,033 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:29:43,054 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:29:43,072 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:29:43,076 | INFO | Total records Bronze : 1020
+2026-06-10 15:29:43,100 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:29:43,112 | INFO | info brut: None
+2026-06-10 15:29:43,203 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:29:43,205 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:29:43,226 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:29:47,307 | INFO | skew:17.39187497081271
+2026-06-10 15:29:47,307 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:29:47,323 | INFO | valeurs manquantes brut: id                                    0
+symbol                                0
+name                                  0
+image                                 0
+current_price                         0
+market_cap                            0
+market_cap_rank                       0
+fully_diluted_valuation               0
+total_volume                          0
+high_24h                              9
+low_24h                               9
+price_change_24h                      9
+price_change_percentage_24h           9
+market_cap_change_24h                 9
+market_cap_change_percentage_24h      9
+circulating_supply                    0
+total_supply                          0
+max_supply                          407
+ath                                   0
+ath_change_percentage                 0
+ath_date                              0
+atl                                   0
+atl_change_percentage                 0
+atl_date                              0
+last_updated                          0
+dtype: int64
+2026-06-10 15:29:47,438 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-29-47.parquet
+2026-06-10 15:29:47,438 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:30:57,832 | INFO | Début Silver Pipeline
+2026-06-10 15:30:57,852 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:30:57,871 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:30:57,894 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:30:57,905 | INFO | Total records Bronze : 1020
+2026-06-10 15:30:57,929 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:30:57,940 | INFO | info brut: None
+2026-06-10 15:30:58,039 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:30:58,040 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:30:58,060 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:31:01,687 | INFO | skew:17.39187497081271
+2026-06-10 15:31:01,691 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:31:01,729 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            9
+low_24h                             9
+price_change_24h                    9
+price_change_percentage_24h         9
+market_cap_change_24h               9
+market_cap_change_percentage_24h    9
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:31:01,847 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-31-01.parquet
+2026-06-10 15:31:01,847 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:32:36,615 | INFO | Début Silver Pipeline
+2026-06-10 15:32:36,635 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:32:36,654 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:32:36,672 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:32:36,678 | INFO | Total records Bronze : 1020
+2026-06-10 15:32:36,700 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:32:36,711 | INFO | info brut: None
+2026-06-10 15:32:36,798 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:32:36,800 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:32:36,817 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:32:39,386 | INFO | skew:17.39187497081271
+2026-06-10 15:32:39,394 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:32:39,428 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:32:39,590 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-32-39.parquet
+2026-06-10 15:32:39,590 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:35:14,041 | INFO | Début Silver Pipeline
+2026-06-10 15:35:14,064 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:35:14,094 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:35:14,112 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:35:14,118 | INFO | Total records Bronze : 1020
+2026-06-10 15:35:14,140 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:35:14,154 | INFO | info brut: None
+2026-06-10 15:35:14,242 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:35:14,243 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:35:14,260 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:35:16,525 | INFO | skew:17.39187497081271
+2026-06-10 15:35:16,539 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:35:16,563 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:35:16,579 | INFO | Nombre d'outliers market_cap : 164
+2026-06-10 15:35:16,728 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-35-16.parquet
+2026-06-10 15:35:16,728 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:36:19,042 | INFO | Début Silver Pipeline
+2026-06-10 15:36:19,063 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:36:19,082 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:36:19,103 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:36:19,112 | INFO | Total records Bronze : 1020
+2026-06-10 15:36:19,143 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:36:19,158 | INFO | info brut: None
+2026-06-10 15:36:19,290 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:36:19,292 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:36:19,332 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:36:22,214 | INFO | skew:17.39187497081271
+2026-06-10 15:36:22,226 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:36:22,258 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:36:22,415 | INFO | atl_change_percentage: 165 outliers
+2026-06-10 15:36:22,672 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-36-22.parquet
+2026-06-10 15:36:22,672 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:41:08,371 | INFO | Début Silver Pipeline
+2026-06-10 15:41:08,391 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:41:08,410 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:41:08,427 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:41:08,432 | INFO | Total records Bronze : 1020
+2026-06-10 15:41:08,454 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:41:08,467 | INFO | info brut: None
+2026-06-10 15:41:08,554 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:41:08,556 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:41:08,573 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:41:12,254 | INFO | skew:17.39187497081271
+2026-06-10 15:41:12,266 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:41:12,296 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:41:12,422 | INFO | atl_change_percentage: 165 outliers
+2026-06-10 15:41:12,616 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-41-12.parquet
+2026-06-10 15:41:12,616 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:45:06,990 | INFO | Début Silver Pipeline
+2026-06-10 15:45:07,008 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:45:07,028 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:45:07,044 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:45:07,049 | INFO | Total records Bronze : 1020
+2026-06-10 15:45:07,074 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:45:07,086 | INFO | info brut: None
+2026-06-10 15:45:07,188 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:45:07,189 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:45:07,209 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:45:09,871 | INFO | skew:17.39187497081271
+2026-06-10 15:45:09,887 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:45:09,933 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:45:10,167 | INFO | atl_change_percentage: 165 outliers
+2026-06-10 15:45:10,477 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-45-10.parquet
+2026-06-10 15:45:10,477 | INFO | Pipeline Silver terminé avec succès
+2026-06-10 15:46:04,003 | INFO | Début Silver Pipeline
+2026-06-10 15:46:04,027 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 15:46:04,055 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 15:46:04,074 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-10 15:46:04,080 | INFO | Total records Bronze : 1020
+2026-06-10 15:46:04,109 | INFO | Shape brut: (1020, 29)
+2026-06-10 15:46:04,122 | INFO | info brut: None
+2026-06-10 15:46:04,245 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.020000e+03  1.020000e+03      1020.000000             1.020000e+03  1.020000e+03  ...  1.020000e+03           1.020000e+03  0.0   80.000000       80.000000
+mean    2.746881e+02  6.348683e+09       245.791176             6.918490e+09  4.163203e+08  ...  4.888923e+01           3.371562e+09  NaN   11.304684     1130.468379
+std     3.427981e+03  6.930354e+10       146.809699             6.954859e+10  3.867292e+09  ...  5.341209e+02           7.610242e+10  NaN   33.334743     3333.474346
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.962321      -96.232086
+25%     5.508675e-02  6.250000e+07       118.000000             8.291576e+07  9.731525e+05  ...  1.072080e-02           8.895285e+00  NaN   -0.464665      -46.466536
+50%     3.298985e-01  1.137088e+08       245.500000             1.855387e+08  6.249432e+06  ...  9.233700e-02           7.829975e+01  NaN    0.976379       97.637907
+75%     1.027500e+00  3.875653e+08       373.000000             6.428441e+08  2.411468e+07  ...  9.071130e-01           7.109876e+02  NaN    5.040056      504.005579
+max     6.269400e+04  1.255942e+12       500.000000             1.255942e+12  5.806209e+10  ...  1.125176e+04           1.721175e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-10 15:46:04,249 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              12
+low_24h                               12
+price_change_24h                      12
+price_change_percentage_24h           12
+market_cap_change_24h                 12
+market_cap_change_percentage_24h      12
+circulating_supply                     0
+total_supply                           0
+max_supply                           412
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1020
+last_updated                           0
+roi.times                            940
+roi.currency                         940
+roi.percentage                       940
+dtype: int64
+2026-06-10 15:46:04,281 | INFO | Shape après nettoyage: (1015, 29)
+2026-06-10 15:46:06,263 | INFO | skew:17.39187497081271
+2026-06-10 15:46:06,276 | INFO | Shape après nettoyage: (1015, 25)
+2026-06-10 15:46:06,295 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-10 15:46:06,357 | INFO | atl_change_percentage: 165 outliers
+2026-06-10 15:46:06,397 | INFO | info des donnees: None
+2026-06-10 15:46:06,477 | INFO | Silver stocké : 2026/6/10/crypto_silver_2026-06-10_15-46-06.parquet
+2026-06-10 15:46:06,477 | INFO | Pipeline Silver terminé avec succès
+2026-06-11 15:09:09,397 | INFO | Début Silver Pipeline
+2026-06-11 15:09:09,544 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-11 15:09:09,806 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-11 15:09:09,967 | INFO | Lecture Bronze : 2026/6/11/crypto_raw_2026-06-11_15-08-49.json
+2026-06-11 15:09:10,212 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-11 15:09:10,235 | INFO | Total records Bronze : 1520
+2026-06-11 15:09:10,327 | INFO | Shape brut: (1520, 29)
+2026-06-11 15:09:10,413 | INFO | info brut: None
+2026-06-11 15:09:10,637 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.520000e+03  1.520000e+03      1520.000000             1.520000e+03  1.520000e+03  ...  1.520000e+03           1.520000e+03  0.0  119.000000      119.000000
+mean    2.553375e+02  5.731445e+09       247.340789             6.270471e+09  3.622300e+08  ...  4.918012e+01           3.412070e+09  NaN   10.554102     1055.410214
+std     3.259002e+03  6.577936e+10       146.018404             6.601229e+10  3.524945e+09  ...  5.357751e+02           7.675402e+10  NaN   31.728642     3172.864211
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.963390      -96.338956
+25%     5.521000e-02  6.233758e+07       120.750000             8.292915e+07  9.358965e+05  ...  1.072080e-02           9.150393e+00  NaN   -0.479890      -47.989005
+50%     3.228790e-01  1.123862e+08       247.000000             1.853096e+08  6.291373e+06  ...  9.169500e-02           7.700778e+01  NaN    0.827707       82.770736
+75%     1.025000e+00  3.814766e+08       374.000000             5.982382e+08  2.267101e+07  ...  9.071130e-01           6.985757e+02  NaN    4.423021      442.302136
+max     6.286800e+04  1.261625e+12       501.000000             1.261625e+12  5.806209e+10  ...  1.125176e+04           1.747336e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-11 15:09:10,640 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              16
+low_24h                               16
+price_change_24h                      16
+price_change_percentage_24h           16
+market_cap_change_24h                 16
+market_cap_change_percentage_24h      16
+circulating_supply                     0
+total_supply                           0
+max_supply                           611
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1520
+last_updated                           0
+roi.times                           1401
+roi.currency                        1401
+roi.percentage                      1401
+dtype: int64
+2026-06-11 15:09:10,687 | INFO | Shape après nettoyage: (1515, 29)
+2026-06-11 15:09:41,673 | INFO | skew:17.348737199535943
+2026-06-11 15:09:41,688 | INFO | Shape après nettoyage: (1515, 25)
+2026-06-11 15:09:41,692 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-11 15:09:41,774 | INFO | atl_change_percentage: 243 outliers
+2026-06-11 15:09:41,824 | INFO | info des donnees: None
+2026-06-11 15:09:42,352 | INFO | Silver stocké : 2026/6/11/crypto_silver_2026-06-11_15-09-42.parquet
+2026-06-11 15:09:42,353 | INFO | Pipeline Silver terminé avec succès
+2026-06-11 15:11:00,330 | INFO | Début Silver Pipeline
+2026-06-11 15:11:00,348 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-11 15:11:00,370 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-11 15:11:00,388 | INFO | Lecture Bronze : 2026/6/11/crypto_raw_2026-06-11_15-08-49.json
+2026-06-11 15:11:00,407 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-11 15:11:00,413 | INFO | Total records Bronze : 1520
+2026-06-11 15:11:00,444 | INFO | Shape brut: (1520, 29)
+2026-06-11 15:11:00,456 | INFO | info brut: None
+2026-06-11 15:11:00,537 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   1.520000e+03  1.520000e+03      1520.000000             1.520000e+03  1.520000e+03  ...  1.520000e+03           1.520000e+03  0.0  119.000000      119.000000
+mean    2.553375e+02  5.731445e+09       247.340789             6.270471e+09  3.622300e+08  ...  4.918012e+01           3.412070e+09  NaN   10.554102     1055.410214
+std     3.259002e+03  6.577936e+10       146.018404             6.601229e+10  3.524945e+09  ...  5.357751e+02           7.675402e+10  NaN   31.728642     3172.864211
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.963390      -96.338956
+25%     5.521000e-02  6.233758e+07       120.750000             8.292915e+07  9.358965e+05  ...  1.072080e-02           9.150393e+00  NaN   -0.479890      -47.989005
+50%     3.228790e-01  1.123862e+08       247.000000             1.853096e+08  6.291373e+06  ...  9.169500e-02           7.700778e+01  NaN    0.827707       82.770736
+75%     1.025000e+00  3.814766e+08       374.000000             5.982382e+08  2.267101e+07  ...  9.071130e-01           6.985757e+02  NaN    4.423021      442.302136
+max     6.286800e+04  1.261625e+12       501.000000             1.261625e+12  5.806209e+10  ...  1.125176e+04           1.747336e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-11 15:11:00,538 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              16
+low_24h                               16
+price_change_24h                      16
+price_change_percentage_24h           16
+market_cap_change_24h                 16
+market_cap_change_percentage_24h      16
+circulating_supply                     0
+total_supply                           0
+max_supply                           611
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 1520
+last_updated                           0
+roi.times                           1401
+roi.currency                        1401
+roi.percentage                      1401
+dtype: int64
+2026-06-11 15:11:00,566 | INFO | Shape après nettoyage: (1515, 29)
+2026-06-11 15:11:03,426 | INFO | skew:17.348737199535943
+2026-06-11 15:11:03,436 | INFO | Shape après nettoyage: (1515, 25)
+2026-06-11 15:11:03,457 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-11 15:11:03,556 | INFO | atl_change_percentage: 243 outliers
+2026-06-11 15:11:03,660 | INFO | info des donnees:             id symbol      name                                              image  current_price     market_cap  ...  month_name  quarter  year  week  hour  minute
+0      bitcoin    btc   Bitcoin  https://coin-images.coingecko.com/coins/images...   61495.000000  1231291031934  ...        June        2  2026    24    13      29
+1     ethereum    eth  Ethereum  https://coin-images.coingecko.com/coins/images...    1636.180000   197329827504  ...        June        2  2026    24    13      29
+2       tether   usdt    Tether  https://coin-images.coingecko.com/coins/images...       0.999282   186810629308  ...        June        2  2026    24    13      29
+3  binancecoin    bnb       BNB  https://coin-images.coingecko.com/coins/images...     588.860000    79327018000  ...        June        2  2026    24    13      29
+4     usd-coin   usdc      USDC  https://coin-images.coingecko.com/coins/images...       0.999930    75025164046  ...        June        2  2026    24    13      29
+
+[5 rows x 34 columns]
+2026-06-11 15:11:03,736 | INFO | Silver stocké : 2026/6/11/crypto_silver_2026-06-11_15-11-03.parquet
+2026-06-11 15:11:03,736 | INFO | Pipeline Silver terminé avec succès

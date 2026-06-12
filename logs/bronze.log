@@ -1,0 +1,36 @@
+2026-06-10 14:30:26,877 | INFO | Appel API page 1
+2026-06-10 14:30:27,915 | INFO | Page 1 OK | 100 cryptos ajoutées
+2026-06-10 14:30:27,916 | INFO | Appel API page 2
+2026-06-10 14:30:28,952 | INFO | Page 2 OK | 100 cryptos ajoutées
+2026-06-10 14:30:28,952 | INFO | Appel API page 3
+2026-06-10 14:30:30,478 | INFO | Page 3 OK | 100 cryptos ajoutées
+2026-06-10 14:30:30,478 | INFO | Appel API page 4
+2026-06-10 14:30:31,729 | INFO | Page 4 OK | 100 cryptos ajoutées
+2026-06-10 14:30:31,730 | INFO | Appel API page 5
+2026-06-10 14:30:32,698 | INFO | Page 5 OK | 100 cryptos ajoutées
+2026-06-10 14:30:32,765 | INFO | Fichier Bronze créé : data\bronze\crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 14:30:32,821 | INFO | Upload MinIO réussi : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-10 14:49:21,350 | INFO | Appel API page 1
+2026-06-10 14:49:22,471 | INFO | Page 1 OK | 100 cryptos
+2026-06-10 14:49:22,471 | INFO | Appel API page 2
+2026-06-10 14:49:23,598 | INFO | Page 2 OK | 100 cryptos
+2026-06-10 14:49:23,598 | INFO | Appel API page 3
+2026-06-10 14:49:24,625 | INFO | Page 3 OK | 100 cryptos
+2026-06-10 14:49:24,625 | INFO | Appel API page 4
+2026-06-10 14:49:25,595 | INFO | Page 4 OK | 100 cryptos
+2026-06-10 14:49:25,596 | INFO | Appel API page 5
+2026-06-10 14:49:26,567 | INFO | Page 5 OK | 100 cryptos
+2026-06-10 14:49:26,621 | INFO | Fichier Bronze créé : data/bronze\crypto_raw_2026-06-10_14-49-26.json
+2026-06-10 14:49:26,689 | INFO | Upload MinIO réussi : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-11 15:08:45,048 | INFO | Appel API page 1
+2026-06-11 15:08:45,877 | INFO | Page 1 OK | 100 cryptos
+2026-06-11 15:08:45,877 | INFO | Appel API page 2
+2026-06-11 15:08:46,714 | INFO | Page 2 OK | 100 cryptos
+2026-06-11 15:08:46,715 | INFO | Appel API page 3
+2026-06-11 15:08:47,563 | INFO | Page 3 OK | 100 cryptos
+2026-06-11 15:08:47,564 | INFO | Appel API page 4
+2026-06-11 15:08:48,405 | INFO | Page 4 OK | 100 cryptos
+2026-06-11 15:08:48,405 | INFO | Appel API page 5
+2026-06-11 15:08:49,427 | INFO | Page 5 OK | 100 cryptos
+2026-06-11 15:08:49,494 | INFO | Fichier Bronze créé : data/bronze\crypto_raw_2026-06-11_15-08-49.json
+2026-06-11 15:08:49,848 | INFO | Upload MinIO réussi : 2026/6/11/crypto_raw_2026-06-11_15-08-49.json

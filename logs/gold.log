@@ -1,0 +1,24 @@
+2026-06-11 15:37:52,128 | INFO | Début Gold Pipeline
+2026-06-11 15:37:52,152 | INFO | Lecture Silver : 2026/6/11/crypto_silver_2026-06-11_15-11-03.parquet
+2026-06-11 15:37:52,834 | INFO | Shape Silver : (1515, 34)
+2026-06-11 15:37:52,863 | INFO | dim_crypto : (1187, 5)
+2026-06-11 15:37:52,871 | ERROR | Erreur Gold Pipeline : "['day', 'month', 'month_name', 'quarter', 'year', 'week'] not in index"
+2026-06-11 16:12:00,952 | INFO | \U0001f680 Début Gold Pipeline
+2026-06-11 16:12:00,973 | INFO | Lecture Silver : 2026/6/11/crypto_silver_2026-06-11_15-11-03.parquet
+2026-06-11 16:12:01,074 | INFO | Shape Silver : (1515, 34)
+2026-06-11 16:12:01,092 | INFO | dim_crypto: (1187, 5)
+2026-06-11 16:12:01,106 | INFO | dim_date: (9, 8)
+2026-06-11 16:12:01,114 | INFO | dim_time: (29, 3)
+2026-06-11 16:12:01,142 | INFO | Intégrité référentielle OK
+2026-06-11 16:12:01,144 | INFO | fact_crypto_market: (3568, 11)
+2026-06-11 16:12:01,248 | INFO | Gold pipeline terminé avec succès
+2026-06-11 16:17:28,499 | INFO |  Début Gold Pipeline
+2026-06-11 16:17:28,521 | INFO | Lecture Silver : 2026/6/11/crypto_silver_2026-06-11_15-11-03.parquet
+2026-06-11 16:17:28,604 | INFO | Shape Silver : (1515, 34)
+2026-06-11 16:17:28,649 | INFO | Intégrité référentielle OK
+2026-06-11 16:17:28,656 | INFO | Bucket GOLD existe déjà
+2026-06-11 16:17:28,680 | INFO | Uploaded \u2192 crypto-gold/dim_crypto.parquet
+2026-06-11 16:17:28,697 | INFO | Uploaded \u2192 crypto-gold/dim_date.parquet
+2026-06-11 16:17:28,716 | INFO | Uploaded \u2192 crypto-gold/dim_time.parquet
+2026-06-11 16:17:28,750 | INFO | Uploaded \u2192 crypto-gold/fact_crypto_market.parquet
+2026-06-11 16:17:28,750 | INFO | Gold pipeline terminé avec succès 

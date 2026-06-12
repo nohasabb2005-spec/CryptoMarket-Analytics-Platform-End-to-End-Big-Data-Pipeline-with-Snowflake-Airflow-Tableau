@@ -1,0 +1,15 @@
+requests
+pandas
+numpy
+pyarrow
+matplotlib 
+seaborn
+minio
+boto3
+s3fs
+
+python-dotenv
+
+snowflake-connector-python
+
+apache-airflow
