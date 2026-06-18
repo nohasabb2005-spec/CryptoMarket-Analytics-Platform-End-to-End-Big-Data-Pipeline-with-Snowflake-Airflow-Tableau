@@ -1,2 +1,7 @@
 .env
 venv
+src.zip
+webserver_config.py
+airflow-webserver.pid
+airflow.cfg
+dags/__pycache__

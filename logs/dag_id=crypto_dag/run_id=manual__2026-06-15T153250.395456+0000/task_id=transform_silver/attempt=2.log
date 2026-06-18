@@ -1,0 +1,40 @@
+[2026-06-15T15:38:12.128+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-15T15:38:12.214+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_dag.transform_silver manual__2026-06-15T15:32:50.395456+00:00 [queued]>
+[2026-06-15T15:38:12.231+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_dag.transform_silver manual__2026-06-15T15:32:50.395456+00:00 [queued]>
+[2026-06-15T15:38:12.239+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 4
+[2026-06-15T15:38:12.265+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform_silver> on 2026-06-15 15:32:50.395456+00:00
+[2026-06-15T15:38:12.279+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_dag', 'transform_silver', 'manual__2026-06-15T15:32:50.395456+00:00', '--job-id', '8', '--raw', '--subdir', 'DAGS_FOLDER/crypto_dag.py', '--cfg-path', '/tmp/tmppv2hrpcx']
+[2026-06-15T15:38:12.286+0000] {standard_task_runner.py:91} INFO - Job 8: Subtask transform_silver
+[2026-06-15T15:38:12.291+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=1547) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-15T15:38:12.293+0000] {standard_task_runner.py:64} INFO - Started process 1548 to run task
+[2026-06-15T15:38:12.394+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_dag.transform_silver manual__2026-06-15T15:32:50.395456+00:00 [running]> on host b8a4dbc9f7b5
+[2026-06-15T15:38:12.558+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='nouhaila' AIRFLOW_CTX_DAG_ID='crypto_dag' AIRFLOW_CTX_TASK_ID='transform_silver' AIRFLOW_CTX_EXECUTION_DATE='2026-06-15T15:32:50.395456+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-15T15:32:50.395456+00:00'
+[2026-06-15T15:38:12.560+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-15T15:38:12.592+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-15T15:38:12.594+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/transformation/clean_data.py']
+[2026-06-15T15:38:12.608+0000] {subprocess.py:86} INFO - Output:
+[2026-06-15T15:38:15.244+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-15T15:38:15.245+0000] {subprocess.py:93} INFO -   File "/opt/***/src/transformation/clean_data.py", line 10, in <module>
+[2026-06-15T15:38:15.251+0000] {subprocess.py:93} INFO -     import matplotlib.pyplot as plt
+[2026-06-15T15:38:15.252+0000] {subprocess.py:93} INFO - ModuleNotFoundError: No module named 'matplotlib'
+[2026-06-15T15:38:15.396+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-15T15:38:15.397+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-15T15:38:15.419+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-15T15:38:15.427+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=crypto_dag, task_id=transform_silver, run_id=manual__2026-06-15T15:32:50.395456+00:00, execution_date=20260615T153250, start_date=20260615T153812, end_date=20260615T153815
+[2026-06-15T15:38:15.462+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 8 for task transform_silver (Bash command failed. The command returned a non-zero exit code 1.; 1548)
+[2026-06-15T15:38:15.485+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-06-15T15:38:15.530+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-15T15:38:15.537+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

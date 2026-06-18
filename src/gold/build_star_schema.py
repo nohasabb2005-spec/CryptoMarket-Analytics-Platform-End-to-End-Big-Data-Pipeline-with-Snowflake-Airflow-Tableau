@@ -3,11 +3,10 @@ import boto3
 import pandas as pd
 import logging
 from io import BytesIO
-from datetime import datetime
 from dotenv import load_dotenv
 
 # =========================
-# 1. ENV
+# ENV
 # =========================
 load_dotenv()
 
@@ -19,7 +18,7 @@ bucket_silver = os.getenv("MINIO_BUCKET_SILVER")
 bucket_gold = os.getenv("MINIO_BUCKET_GOLD")
 
 # =========================
-# 2. LOGGING
+# LOGGING
 # =========================
 os.makedirs("logs", exist_ok=True)
 
@@ -32,7 +31,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # =========================
-# 3. MINIO CONNECTION
+# MINIO
 # =========================
 s3 = boto3.client(
     "s3",
@@ -42,21 +41,21 @@ s3 = boto3.client(
 )
 
 try:
-    logger.info("🚀 Début Gold Pipeline")
+    logger.info(" Début Gold Pipeline")
 
     # =========================
-    # 4. LIRE SILVER
+    # LIRE SILVER
     # =========================
     response = s3.list_objects_v2(Bucket=bucket_silver)
 
+    if "Contents" not in response:
+        raise Exception("Aucun fichier Silver trouvé")
+
     files = [
         obj["Key"]
-        for obj in response.get("Contents", [])
+        for obj in response["Contents"]
         if obj["Key"].endswith(".parquet")
     ]
-
-    if not files:
-        raise Exception("Aucun fichier Silver trouvé")
 
     latest_file = sorted(files)[-1]
 
@@ -68,16 +67,16 @@ try:
     logger.info(f"Shape Silver : {df.shape}")
 
     # =========================
-    # 5. DATE TIME EXTRACTION
+    # DATE TIME
     # =========================
     df["last_updated"] = pd.to_datetime(df["last_updated"])
 
-    df["full_date"] = df["last_updated"].dt.date
+    df["full_date"] = df["last_updated"].dt.normalize() 
     df["hour"] = df["last_updated"].dt.hour
     df["minute"] = df["last_updated"].dt.minute
 
     # =========================
-    # 6. DIM_CRYPTO
+    # DIM CRYPTO
     # =========================
     dim_crypto = (
         df[["id", "name", "symbol", "market_cap_rank"]]
@@ -86,19 +85,10 @@ try:
     )
 
     dim_crypto["crypto_id"] = range(1, len(dim_crypto) + 1)
-
-    dim_crypto = dim_crypto.rename(
-        columns={"id": "coin_gecko_id"}
-    )
-
-    dim_crypto = dim_crypto[
-        ["crypto_id", "coin_gecko_id", "name", "symbol", "market_cap_rank"]
-    ]
-
-    logger.info(f"dim_crypto: {dim_crypto.shape}")
+    dim_crypto = dim_crypto.rename(columns={"id": "coin_gecko_id"})
 
     # =========================
-    # 7. DIM_DATE
+    # DIM DATE
     # =========================
     dim_date = (
         df[["full_date"]]
@@ -109,23 +99,15 @@ try:
 
     dim_date["date_id"] = range(1, len(dim_date) + 1)
 
-    dt = pd.to_datetime(dim_date["full_date"])
-
-    dim_date["day"] = dt.dt.day
-    dim_date["month"] = dt.dt.month
-    dim_date["month_name"] = dt.dt.month_name()
-    dim_date["quarter"] = dt.dt.quarter
-    dim_date["year"] = dt.dt.year
-    dim_date["week"] = dt.dt.isocalendar().week
-
-    dim_date = dim_date[
-        ["date_id", "full_date", "day", "month", "month_name", "quarter", "year", "week"]
-    ]
-
-    logger.info(f"dim_date: {dim_date.shape}")
+    dim_date["day"] = dim_date["full_date"].dt.day
+    dim_date["month"] = dim_date["full_date"].dt.month
+    dim_date["month_name"] = dim_date["full_date"].dt.month_name()
+    dim_date["quarter"] = dim_date["full_date"].dt.quarter
+    dim_date["year"] = dim_date["full_date"].dt.year
+    dim_date["week"] = dim_date["full_date"].dt.isocalendar().week.astype(int)
 
     # =========================
-    # 8. DIM_TIME
+    # DIM TIME
     # =========================
     dim_time = (
         df[["hour", "minute"]]
@@ -136,55 +118,32 @@ try:
 
     dim_time["time_id"] = range(1, len(dim_time) + 1)
 
-    dim_time = dim_time[
-        ["time_id", "hour", "minute"]
-    ]
-
-    logger.info(f"dim_time: {dim_time.shape}")
-
     # =========================
-    # 9. FACT TABLE
+    # FACT
     # =========================
     fact = df.copy()
 
-    # crypto key
-    fact = fact.merge(
-        dim_crypto[["crypto_id", "coin_gecko_id"]],
-        left_on="id",
-        right_on="coin_gecko_id",
-        how="left"
-    )
+    fact = fact.merge(dim_crypto[["crypto_id", "coin_gecko_id"]],
+                      left_on="id", right_on="coin_gecko_id", how="left")
 
-    # date key
-    fact = fact.merge(
-        dim_date[["date_id", "full_date"]],
-        on="full_date",
-        how="left"
-    )
+    fact = fact.merge(dim_date[["date_id", "full_date"]],
+                      on="full_date", how="left")
 
-    # time key
-    fact = fact.merge(
-        dim_time,
-        on=["hour", "minute"],
-        how="left"
-    )
+    fact = fact.merge(dim_time,
+                      on=["hour", "minute"], how="left")
 
     # =========================
-    # 10. INTEGRITY CHECK
+    # CHECK
     # =========================
     if fact["crypto_id"].isna().sum() > 0:
         raise Exception("crypto_id non résolu")
-
     if fact["date_id"].isna().sum() > 0:
         raise Exception("date_id non résolu")
-
     if fact["time_id"].isna().sum() > 0:
         raise Exception("time_id non résolu")
 
-    logger.info("Intégrité référentielle OK")
-
     # =========================
-    # 11. FACT FINAL
+    # FACT FINAL
     # =========================
     fact["fact_id"] = range(1, len(fact) + 1)
 
@@ -204,10 +163,8 @@ try:
         ]
     ]
 
-    logger.info(f"fact_crypto_market: {fact_crypto_market.shape}")
-
     # =========================
-    # 12. CREATE BUCKET GOLD
+    # CREATE BUCKET
     # =========================
     try:
         s3.head_bucket(Bucket=bucket_gold)
@@ -215,7 +172,7 @@ try:
         s3.create_bucket(Bucket=bucket_gold)
 
     # =========================
-    # 13. FUNCTION UPLOAD
+    # UPLOAD
     # =========================
     def upload(df, name):
         buffer = BytesIO()
@@ -228,9 +185,6 @@ try:
             Body=buffer.getvalue()
         )
 
-    # =========================
-    # 14. SAVE TABLES
-    # =========================
     upload(dim_crypto, "dim_crypto.parquet")
     upload(dim_date, "dim_date.parquet")
     upload(dim_time, "dim_time.parquet")
@@ -240,3 +194,4 @@ try:
 
 except Exception as e:
     logger.error(f"Erreur Gold Pipeline: {str(e)}")
+    raise

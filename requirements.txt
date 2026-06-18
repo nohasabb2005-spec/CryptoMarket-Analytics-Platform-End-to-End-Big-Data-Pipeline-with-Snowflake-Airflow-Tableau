@@ -1,12 +1,11 @@
-requests
 pandas
-numpy
-pyarrow
-matplotlib 
-seaborn
-minio
+requests
 boto3
-s3fs
+minio
+pyarrow
+snowflake-connector-python
+matplotlib
+seaborn
 
 python-dotenv
 

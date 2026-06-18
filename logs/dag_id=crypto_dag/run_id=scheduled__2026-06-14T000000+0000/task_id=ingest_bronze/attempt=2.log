@@ -1,0 +1,80 @@
+[2026-06-15T11:34:18.655+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-15T11:34:18.768+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_dag.ingest_bronze scheduled__2026-06-14T00:00:00+00:00 [queued]>
+[2026-06-15T11:34:18.787+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_dag.ingest_bronze scheduled__2026-06-14T00:00:00+00:00 [queued]>
+[2026-06-15T11:34:18.788+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 4
+[2026-06-15T11:34:18.813+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): ingest_bronze> on 2026-06-14 00:00:00+00:00
+[2026-06-15T11:34:18.829+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_dag', 'ingest_bronze', 'scheduled__2026-06-14T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/crypto_dag.py', '--cfg-path', '/tmp/tmpllk9adje']
+[2026-06-15T11:34:18.837+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask ingest_bronze
+[2026-06-15T11:34:18.845+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=283) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-15T11:34:18.847+0000] {standard_task_runner.py:64} INFO - Started process 284 to run task
+[2026-06-15T11:34:18.942+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_dag.ingest_bronze scheduled__2026-06-14T00:00:00+00:00 [running]> on host 7cb0ec6125f1
+[2026-06-15T11:34:19.166+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='nouhaila' AIRFLOW_CTX_DAG_ID='crypto_dag' AIRFLOW_CTX_TASK_ID='ingest_bronze' AIRFLOW_CTX_EXECUTION_DATE='2026-06-14T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-14T00:00:00+00:00'
+[2026-06-15T11:34:19.168+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-15T11:34:19.231+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-15T11:34:19.233+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/ingestion/fetch_coingecko.py']
+[2026-06-15T11:34:19.248+0000] {subprocess.py:86} INFO - Output:
+[2026-06-15T11:34:21.029+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-15T11:34:21.030+0000] {subprocess.py:93} INFO -   File "/opt/***/src/ingestion/fetch_coingecko.py", line 6, in <module>
+[2026-06-15T11:34:21.034+0000] {subprocess.py:93} INFO -     from minio import Minio
+[2026-06-15T11:34:21.035+0000] {subprocess.py:93} INFO - ModuleNotFoundError: No module named 'minio'
+[2026-06-15T11:34:21.083+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-15T11:34:21.085+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-15T11:34:21.104+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-15T11:34:21.113+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=crypto_dag, task_id=ingest_bronze, run_id=scheduled__2026-06-14T00:00:00+00:00, execution_date=20260614T000000, start_date=20260615T113418, end_date=20260615T113421
+[2026-06-15T11:34:21.137+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 3 for task ingest_bronze (Bash command failed. The command returned a non-zero exit code 1.; 284)
+[2026-06-15T11:34:21.162+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-06-15T11:34:21.213+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-15T11:34:21.219+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-06-15T13:30:01.496+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-15T13:30:01.573+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_dag.ingest_bronze scheduled__2026-06-14T00:00:00+00:00 [queued]>
+[2026-06-15T13:30:01.591+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_dag.ingest_bronze scheduled__2026-06-14T00:00:00+00:00 [queued]>
+[2026-06-15T13:30:01.592+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 4
+[2026-06-15T13:30:01.624+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): ingest_bronze> on 2026-06-14 00:00:00+00:00
+[2026-06-15T13:30:01.640+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_dag', 'ingest_bronze', 'scheduled__2026-06-14T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/crypto_dag.py', '--cfg-path', '/tmp/tmp_kv8bx7n']
+[2026-06-15T13:30:01.646+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask ingest_bronze
+[2026-06-15T13:30:01.651+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=238) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-15T13:30:01.655+0000] {standard_task_runner.py:64} INFO - Started process 244 to run task
+[2026-06-15T13:30:01.737+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_dag.ingest_bronze scheduled__2026-06-14T00:00:00+00:00 [running]> on host b8a4dbc9f7b5
+[2026-06-15T13:30:01.905+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='nouhaila' AIRFLOW_CTX_DAG_ID='crypto_dag' AIRFLOW_CTX_TASK_ID='ingest_bronze' AIRFLOW_CTX_EXECUTION_DATE='2026-06-14T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-14T00:00:00+00:00'
+[2026-06-15T13:30:01.907+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-15T13:30:01.942+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-15T13:30:01.944+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/ingestion/fetch_coingecko.py']
+[2026-06-15T13:30:01.956+0000] {subprocess.py:86} INFO - Output:
+[2026-06-15T13:30:03.549+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-15T13:30:03.551+0000] {subprocess.py:93} INFO -   File "/opt/***/src/ingestion/fetch_coingecko.py", line 6, in <module>
+[2026-06-15T13:30:03.560+0000] {subprocess.py:93} INFO -     from minio import Minio
+[2026-06-15T13:30:03.566+0000] {subprocess.py:93} INFO - ModuleNotFoundError: No module named 'minio'
+[2026-06-15T13:30:03.634+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-15T13:30:03.635+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-15T13:30:03.666+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-15T13:30:03.682+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=crypto_dag, task_id=ingest_bronze, run_id=scheduled__2026-06-14T00:00:00+00:00, execution_date=20260614T000000, start_date=20260615T133001, end_date=20260615T133003
+[2026-06-15T13:30:03.723+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 3 for task ingest_bronze (Bash command failed. The command returned a non-zero exit code 1.; 244)
+[2026-06-15T13:30:03.760+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-06-15T13:30:03.812+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-15T13:30:03.817+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

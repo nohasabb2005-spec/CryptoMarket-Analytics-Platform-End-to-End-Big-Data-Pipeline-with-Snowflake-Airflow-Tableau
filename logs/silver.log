@@ -1106,3 +1106,265 @@ dtype: int64
 [5 rows x 34 columns]
 2026-06-11 15:11:03,736 | INFO | Silver stocké : 2026/6/11/crypto_silver_2026-06-11_15-11-03.parquet
 2026-06-11 15:11:03,736 | INFO | Pipeline Silver terminé avec succès
+2026-06-12 12:00:49,729 | INFO | Début Silver Pipeline
+2026-06-12 12:00:49,751 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-30-32.json
+2026-06-12 12:00:49,772 | INFO | Lecture Bronze : 2026/6/10/crypto_raw_2026-06-10_14-49-26.json
+2026-06-12 12:00:49,791 | INFO | Lecture Bronze : 2026/6/11/crypto_raw_2026-06-11_15-08-49.json
+2026-06-12 12:00:49,807 | INFO | Lecture Bronze : 2026/6/12/crypto_raw_2026-06-12_12-00-39.json
+2026-06-12 12:00:49,828 | INFO | Lecture Bronze : 2026/6/9/crypto_raw_2026-06-09_11-55-03.json
+2026-06-12 12:00:49,835 | INFO | Total records Bronze : 2020
+2026-06-12 12:00:49,893 | INFO | Shape brut: (2020, 29)
+2026-06-12 12:00:49,934 | INFO | info brut: None
+2026-06-12 12:00:50,039 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  total_volume  ...           atl  atl_change_percentage  roi   roi.times  roi.percentage
+count   2.020000e+03  2.020000e+03      2020.000000             2.020000e+03  2.020000e+03  ...  2.020000e+03           2.020000e+03  0.0  159.000000      159.000000
+mean    2.463480e+02  5.430925e+09       248.123762             5.956730e+09  3.367857e+08  ...  4.932694e+01           3.397146e+09  NaN   10.094160     1009.416016
+std     3.178147e+03  6.406241e+10       145.609945             6.429033e+10  3.357281e+09  ...  5.366080e+02           7.629233e+10  NaN   30.649000     3064.900041
+min     3.268640e-10  4.148513e+07         1.000000             4.148513e+07  0.000000e+00  ...  1.023120e-13          -2.569000e-02  NaN   -0.963390      -96.338956
+25%     5.521000e-02  6.240713e+07       122.000000             8.292495e+07  9.302898e+05  ...  1.072080e-02           9.722260e+00  NaN   -0.481193      -48.119282
+50%     3.228790e-01  1.123862e+08       248.000000             1.853096e+08  6.258034e+06  ...  9.116650e-02           7.700778e+01  NaN    0.827707       82.770736
+75%     1.025000e+00  3.771797e+08       374.000000             5.945597e+08  2.182620e+07  ...  9.071130e-01           7.066213e+02  NaN    4.410988      441.098770
+max     6.363700e+04  1.275203e+12       501.000000             1.275203e+12  5.806209e+10  ...  1.125176e+04           1.747336e+12  NaN  168.955448    16895.544778
+
+[8 rows x 21 columns]
+2026-06-12 12:00:50,040 | INFO | valeurs manquantes brut: id                                     0
+symbol                                 0
+name                                   0
+image                                  0
+current_price                          0
+market_cap                             0
+market_cap_rank                        0
+fully_diluted_valuation                0
+total_volume                           0
+high_24h                              21
+low_24h                               21
+price_change_24h                      21
+price_change_percentage_24h           21
+market_cap_change_24h                 21
+market_cap_change_percentage_24h      21
+circulating_supply                     0
+total_supply                           0
+max_supply                           810
+ath                                    0
+ath_change_percentage                  0
+ath_date                               0
+atl                                    0
+atl_change_percentage                  0
+atl_date                               0
+roi                                 2020
+last_updated                           0
+roi.times                           1861
+roi.currency                        1861
+roi.percentage                      1861
+dtype: int64
+2026-06-12 12:00:50,070 | INFO | Shape après nettoyage: (2014, 29)
+2026-06-12 12:00:53,547 | INFO | skew:17.319928767510454
+2026-06-12 12:00:53,568 | INFO | Shape après nettoyage: (2014, 25)
+2026-06-12 12:00:53,605 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-12 12:00:53,725 | INFO | atl_change_percentage: 322 outliers
+2026-06-12 12:00:53,856 | INFO | info des donnees:             id symbol      name                                              image  current_price     market_cap  ...  month_name  quarter  year  week  hour  minute
+0      bitcoin    btc   Bitcoin  https://coin-images.coingecko.com/coins/images...   61495.000000  1231291031934  ...        June        2  2026    24    13      29
+1     ethereum    eth  Ethereum  https://coin-images.coingecko.com/coins/images...    1636.180000   197329827504  ...        June        2  2026    24    13      29
+2       tether   usdt    Tether  https://coin-images.coingecko.com/coins/images...       0.999282   186810629308  ...        June        2  2026    24    13      29
+3  binancecoin    bnb       BNB  https://coin-images.coingecko.com/coins/images...     588.860000    79327018000  ...        June        2  2026    24    13      29
+4     usd-coin   usdc      USDC  https://coin-images.coingecko.com/coins/images...       0.999930    75025164046  ...        June        2  2026    24    13      29
+
+[5 rows x 34 columns]
+2026-06-12 12:00:54,252 | INFO | Silver stocké : 2026/6/12/crypto_silver_2026-06-12_12-00-54.parquet
+2026-06-12 12:00:54,252 | INFO | Pipeline Silver terminé avec succès
+2026-06-15 13:08:10,515 | INFO | Début Silver Pipeline
+2026-06-15 13:08:10,534 | INFO | Lecture Bronze : 2026/6/15/crypto_raw_2026-06-15_13-07-02.json
+2026-06-15 13:08:10,563 | INFO | Total records Bronze : 500
+2026-06-15 13:08:10,582 | INFO | Shape brut: (500, 29)
+2026-06-15 13:08:10,613 | INFO | info brut: None
+2026-06-15 13:08:10,739 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  ...  atl_change_percentage  roi   roi.times  roi.percentage
+count   5.000000e+02  5.000000e+02       500.000000             5.000000e+02  ...           5.000000e+02  0.0   39.000000       39.000000
+mean    2.264095e+02  4.686708e+09       250.500000             5.198935e+09  ...           4.095193e+09  NaN    9.218884      921.888414
+std     3.030726e+03  6.092262e+10       144.481833             6.116108e+10  ...           9.157045e+10  NaN   28.596883     2859.688300
+min     3.459160e-10  4.427810e+07         1.000000             4.462517e+07  ...           0.000000e+00  NaN   -0.960197      -96.019656
+25%     5.439775e-02  6.704384e+07       125.750000             8.554671e+07  ...           1.627373e+01  NaN   -0.465746      -46.574624
+50%     3.225215e-01  1.145978e+08       250.500000             1.918313e+08  ...           7.890671e+01  NaN    0.873110       87.310953
+75%     1.035000e+00  3.661696e+08       375.250000             5.982653e+08  ...           7.314353e+02  NaN    3.869800      386.980038
+max     6.610500e+04  1.326708e+12       500.000000             1.326711e+12  ...           2.047578e+12  NaN  167.697767    16769.776713
+
+[8 rows x 21 columns]
+2026-06-15 13:08:10,739 | INFO | valeurs manquantes brut: id                                    0
+symbol                                0
+name                                  0
+image                                 0
+current_price                         0
+market_cap                            0
+market_cap_rank                       0
+fully_diluted_valuation               0
+total_volume                          0
+high_24h                              7
+low_24h                               7
+price_change_24h                      7
+price_change_percentage_24h           7
+market_cap_change_24h                 7
+market_cap_change_percentage_24h      7
+circulating_supply                    0
+total_supply                          0
+max_supply                          199
+ath                                   0
+ath_change_percentage                 0
+ath_date                              0
+atl                                   0
+atl_change_percentage                 0
+atl_date                              0
+roi                                 500
+last_updated                          0
+roi.times                           461
+roi.currency                        461
+roi.percentage                      461
+dtype: int64
+2026-06-15 13:08:10,769 | INFO | Shape après nettoyage: (500, 29)
+2026-06-15 13:08:14,152 | INFO | skew:17.348842892190543
+2026-06-15 13:08:14,171 | INFO | Shape après nettoyage: (500, 25)
+2026-06-15 13:08:14,200 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-15 13:08:14,269 | INFO | atl_change_percentage: 80 outliers
+2026-06-15 13:08:14,365 | INFO | info des donnees:             id symbol      name                                              image  current_price  ...  quarter  year  week  hour  minute
+0      bitcoin    btc   Bitcoin  https://coin-images.coingecko.com/coins/images...   66105.000000  ...        2  2026    25    12       6
+1     ethereum    eth  Ethereum  https://coin-images.coingecko.com/coins/images...    1761.720000  ...        2  2026    25    12       6
+2       tether   usdt    Tether  https://coin-images.coingecko.com/coins/images...       0.999401  ...        2  2026    25    12       6
+3  binancecoin    bnb       BNB  https://coin-images.coingecko.com/coins/images...     619.540000  ...        2  2026    25    12       6
+4       ripple    xrp       XRP  https://coin-images.coingecko.com/coins/images...       1.230000  ...        2  2026    25    12       6
+
+[5 rows x 34 columns]
+2026-06-15 13:08:14,839 | INFO | Silver stocké : 2026/6/15/crypto_silver_2026-06-15_13-08-14.parquet
+2026-06-15 13:08:14,839 | INFO | Pipeline Silver terminé avec succès
+2026-06-15 16:18:13,390 | INFO | Début Silver Pipeline
+2026-06-15 16:18:13,416 | INFO | Lecture Bronze : 2026/6/15/crypto_raw_2026-06-15_16-17-49.json
+2026-06-15 16:18:13,448 | INFO | Total records Bronze : 500
+2026-06-15 16:18:13,471 | INFO | Shape brut: (500, 29)
+2026-06-15 16:18:13,499 | INFO | info brut: None
+2026-06-15 16:18:13,625 | INFO | statistique brut:        current_price    market_cap  market_cap_rank  fully_diluted_valuation  ...  atl_change_percentage  roi   roi.times  roi.percentage
+count   5.000000e+02  5.000000e+02       500.000000             5.000000e+02  ...           5.000000e+02  0.0   39.000000       39.000000
+mean    2.276810e+02  4.722349e+09       250.500000             5.234042e+09  ...           4.233901e+09  NaN    9.235024      923.502380
+std     3.051184e+03  6.132182e+10       144.481833             6.156195e+10  ...           9.467205e+10  NaN   28.530904     2853.090384
+min     3.496470e-10  4.425865e+07         1.000000             4.462450e+07  ...           0.000000e+00  NaN   -0.960177      -96.017652
+25%     5.454425e-02  6.690684e+07       125.750000             8.567361e+07  ...           1.655276e+01  NaN   -0.458845      -45.884494
+50%     3.314100e-01  1.149247e+08       250.500000             1.920168e+08  ...           7.993121e+01  NaN    0.882766       88.276592
+75%     1.035000e+00  3.674540e+08       375.250000             5.921264e+08  ...           7.293560e+02  NaN    3.880010      388.001009
+max     6.657000e+04  1.334789e+12       500.000000             1.334791e+12  ...           2.116931e+12  NaN  166.857921    16685.792050
+
+[8 rows x 21 columns]
+2026-06-15 16:18:13,625 | INFO | valeurs manquantes brut: id                                    0
+symbol                                0
+name                                  0
+image                                 0
+current_price                         0
+market_cap                            0
+market_cap_rank                       0
+fully_diluted_valuation               0
+total_volume                          0
+high_24h                              6
+low_24h                               6
+price_change_24h                      6
+price_change_percentage_24h           6
+market_cap_change_24h                 6
+market_cap_change_percentage_24h      6
+circulating_supply                    0
+total_supply                          0
+max_supply                          199
+ath                                   0
+ath_change_percentage                 0
+ath_date                              0
+atl                                   0
+atl_change_percentage                 0
+atl_date                              0
+roi                                 500
+last_updated                          0
+roi.times                           461
+roi.currency                        461
+roi.percentage                      461
+dtype: int64
+2026-06-15 16:18:13,659 | INFO | Shape après nettoyage: (500, 29)
+2026-06-15 16:18:17,305 | INFO | skew:17.34884289219054
+2026-06-15 16:18:17,318 | INFO | Shape après nettoyage: (500, 25)
+2026-06-15 16:18:17,353 | INFO | valeurs manquantes brut: id                                  0
+symbol                              0
+name                                0
+image                               0
+current_price                       0
+market_cap                          0
+market_cap_rank                     0
+fully_diluted_valuation             0
+total_volume                        0
+high_24h                            0
+low_24h                             0
+price_change_24h                    0
+price_change_percentage_24h         0
+market_cap_change_24h               0
+market_cap_change_percentage_24h    0
+circulating_supply                  0
+total_supply                        0
+max_supply                          0
+ath                                 0
+ath_change_percentage               0
+ath_date                            0
+atl                                 0
+atl_change_percentage               0
+atl_date                            0
+last_updated                        0
+dtype: int64
+2026-06-15 16:18:17,464 | INFO | atl_change_percentage: 79 outliers
+2026-06-15 16:18:17,556 | INFO | info des donnees:             id symbol      name                                              image  current_price  ...  quarter  year  week  hour  minute
+0      bitcoin    btc   Bitcoin  https://coin-images.coingecko.com/coins/images...   66570.000000  ...        2  2026    25    15      16
+1     ethereum    eth  Ethereum  https://coin-images.coingecko.com/coins/images...    1814.270000  ...        2  2026    25    15      16
+2       tether   usdt    Tether  https://coin-images.coingecko.com/coins/images...       0.999302  ...        2  2026    25    15      16
+3  binancecoin    bnb       BNB  https://coin-images.coingecko.com/coins/images...     624.790000  ...        2  2026    25    15      16
+4       ripple    xrp       XRP  https://coin-images.coingecko.com/coins/images...       1.250000  ...        2  2026    25    15      16
+
+[5 rows x 34 columns]
+2026-06-15 16:18:17,649 | INFO | Silver stocké : 2026/6/15/crypto_silver_2026-06-15_16-18-17.parquet
+2026-06-15 16:18:17,649 | INFO | Pipeline Silver terminé avec succès

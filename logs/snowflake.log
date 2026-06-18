@@ -19,3 +19,186 @@ Traceback (most recent call last):
     if account.find(".") > 0 and _is_china_region(account.split(".")[1]):
        ^^^^^^^^^^^^
 AttributeError: 'NoneType' object has no attribute 'find'
+2026-06-12 11:21:08,867 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 11:21:08,868 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 11:21:08,869 | ERROR | Erreur Snowflake: 'NoneType' object has no attribute 'find'
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 38, in <module>
+    conn = snowflake.connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\__init__.py", line 76, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\connection.py", line 706, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\connection.py", line 1153, in connect
+    self.__config(**kwargs)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\connection.py", line 1758, in __config
+    self._host = construct_hostname(kwargs.get("region"), self._account)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\util_text.py", line 324, in construct_hostname
+    if account.find(".") > 0 and _is_china_region(account.split(".")[1]):
+       ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'find'
+2026-06-12 11:29:28,583 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 11:29:28,583 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 11:29:28,584 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 11:29:32,094 | INFO | Connexion Snowflake OK
+2026-06-12 11:29:32,766 | ERROR | Erreur Snowflake: 090105 (22000): 01c4ff75-0001-d56c-0000-000293c6dded: Cannot perform CREATE SCHEMA. This session does not have a current database. Call 'USE DATABASE', or use a qualified name.
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 53, in <module>
+    cursor.execute(f"CREATE SCHEMA IF NOT EXISTS {SNOWFLAKE_SCHEMA}")
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\cursor.py", line 1142, in execute
+    Error.errorhandler_wrapper(self.connection, self, error_class, errvalue)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 298, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 354, in hand_to_other_handler
+    cursor.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 229, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 090105 (22000): 01c4ff75-0001-d56c-0000-000293c6dded: Cannot perform CREATE SCHEMA. This session does not have a current database. Call 'USE DATABASE', or use a qualified name.
+2026-06-12 11:52:47,939 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 11:52:47,940 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 11:52:47,940 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 11:52:50,654 | INFO | Connexion Snowflake OK
+2026-06-12 11:52:50,950 | ERROR | Erreur Snowflake: 090105 (22000): 01c4ff8c-0001-d56c-0000-000293c6ddf1: Cannot perform CREATE SCHEMA. This session does not have a current database. Call 'USE DATABASE', or use a qualified name.
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 53, in <module>
+    cursor.execute(f"CREATE SCHEMA IF NOT EXISTS {SNOWFLAKE_SCHEMA}")
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\cursor.py", line 1142, in execute
+    Error.errorhandler_wrapper(self.connection, self, error_class, errvalue)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 298, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 354, in hand_to_other_handler
+    cursor.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 229, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 090105 (22000): 01c4ff8c-0001-d56c-0000-000293c6ddf1: Cannot perform CREATE SCHEMA. This session does not have a current database. Call 'USE DATABASE', or use a qualified name.
+2026-06-12 11:54:56,347 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 11:54:56,348 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 11:54:56,349 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 11:55:00,073 | INFO | Connexion Snowflake OK
+2026-06-12 11:55:00,257 | ERROR | Erreur Snowflake: 002043 (02000): 01c4ff8f-0001-d619-0000-000293c64c9d: SQL compilation error:
+Object does not exist, or operation cannot be performed.
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 50, in <module>
+    cursor.execute(f"USE DATABASE {SNOWFLAKE_DATABASE}")
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\cursor.py", line 1142, in execute
+    Error.errorhandler_wrapper(self.connection, self, error_class, errvalue)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 298, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 354, in hand_to_other_handler
+    cursor.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 229, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 002043 (02000): 01c4ff8f-0001-d619-0000-000293c64c9d: SQL compilation error:
+Object does not exist, or operation cannot be performed.
+2026-06-12 11:55:39,335 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 11:55:39,335 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 11:55:39,336 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 11:55:41,813 | INFO | Connexion Snowflake OK
+2026-06-12 11:55:42,031 | ERROR | Erreur Snowflake: 002043 (02000): 01c4ff8f-0001-d56c-0000-000293c6ddf5: SQL compilation error:
+Object does not exist, or operation cannot be performed.
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 49, in <module>
+    cursor.execute(f"USE DATABASE {SNOWFLAKE_DATABASE}")
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\cursor.py", line 1142, in execute
+    Error.errorhandler_wrapper(self.connection, self, error_class, errvalue)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 298, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 354, in hand_to_other_handler
+    cursor.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\venv\Lib\site-packages\snowflake\connector\errors.py", line 229, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 002043 (02000): 01c4ff8f-0001-d56c-0000-000293c6ddf5: SQL compilation error:
+Object does not exist, or operation cannot be performed.
+2026-06-12 11:56:52,427 | INFO | \U0001f680 Début chargement Snowflake
+2026-06-12 11:56:52,427 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 11:56:52,428 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 11:56:55,083 | INFO | Connexion Snowflake OK
+2026-06-12 11:56:56,456 | INFO | Tables créées
+2026-06-12 11:56:56,456 | ERROR | Erreur Snowflake: name 'dim_crypto' is not defined
+Traceback (most recent call last):
+  File "C:\Users\PRO\Desktop\Crypto_Data_Pipeline\src\warehouse\load_snowflake.py", line 129, in <module>
+    insert_dataframe(dim_crypto, "DIM_CRYPTO")
+                     ^^^^^^^^^^
+NameError: name 'dim_crypto' is not defined
+2026-06-12 12:05:01,321 | INFO | Gold data loaded from MinIO
+2026-06-12 12:05:01,323 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:05:01,324 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:05:10,129 | INFO | Connexion Snowflake OK
+2026-06-12 12:05:11,116 | INFO | Tables créées
+2026-06-12 12:09:18,356 | INFO | Gold data loaded from MinIO
+2026-06-12 12:09:18,357 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:09:18,358 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:09:20,918 | INFO | Connexion Snowflake OK
+2026-06-12 12:09:22,876 | INFO | Tables créées
+2026-06-12 12:11:20,591 | INFO | Gold data loaded from MinIO
+2026-06-12 12:11:20,592 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:11:20,592 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:11:23,493 | INFO | Connexion Snowflake OK
+2026-06-12 12:11:25,355 | INFO | Tables créées
+2026-06-12 12:29:05,756 | INFO | Gold data loaded from MinIO
+2026-06-12 12:29:05,757 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:29:05,758 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:29:08,523 | INFO | Connexion Snowflake OK
+2026-06-12 12:29:10,591 | INFO | Tables créées
+2026-06-12 12:29:58,961 | INFO | Data loaded from MinIO
+2026-06-12 12:29:58,968 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:29:58,968 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:30:04,015 | INFO | Tables created
+2026-06-12 12:32:33,259 | INFO | Data loaded from MinIO
+2026-06-12 12:32:33,264 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:32:33,265 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:32:38,224 | INFO | Tables created
+2026-06-12 12:34:37,053 | INFO | Data loaded from MinIO
+2026-06-12 12:34:37,078 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:34:37,079 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:34:42,030 | INFO | Tables created
+2026-06-12 12:53:57,798 | INFO | Data loaded from MinIO
+2026-06-12 12:53:57,815 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:53:57,815 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:54:02,748 | INFO | Tables created
+2026-06-12 12:59:41,834 | INFO | Data loaded from MinIO
+2026-06-12 12:59:41,845 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 12:59:41,845 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 12:59:46,852 | INFO | Tables created
+2026-06-12 14:42:07,343 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 14:42:07,344 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 14:42:08,005 | WARNING | Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='jazsnmz-nw36352.snowflakecomputing.com', port=443): Failed to resolve 'jazsnmz-nw36352.snowflakecomputing.com' ([Errno 11001] getaddrinfo failed)")': /session/v1/login-request?request_id=43288b3a-c120-489b-86c0-99ad7dc1018c&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=0cd0a367-1dc2-45db-b086-62b8c7f796fb
+2026-06-12 14:42:09,110 | WARNING | Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='jazsnmz-nw36352.snowflakecomputing.com', port=443): Failed to resolve 'jazsnmz-nw36352.snowflakecomputing.com' ([Errno 11001] getaddrinfo failed)")': /session/v1/login-request?request_id=ffb21e9c-6dcd-4a08-838c-bc60b7f65a47&warehouse=COMPUTE_WH&roleName=ACCOUNTADMIN&request_guid=417edd6d-30ff-43ae-b4ef-a884f072ce1f
+2026-06-12 15:13:05,507 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 15:13:05,507 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 15:13:10,279 | INFO | Tables created
+2026-06-12 15:19:56,308 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 15:19:56,309 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 15:20:00,969 | INFO | Tables created
+2026-06-12 15:20:03,246 | INFO | DIM_CRYPTO loaded => 1548 rows
+2026-06-12 15:21:52,722 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-12 15:21:52,770 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-12 15:21:57,386 | INFO | Tables created
+2026-06-12 15:21:59,234 | INFO | DIM_CRYPTO loaded => 1548 rows
+2026-06-12 15:22:00,502 | INFO | DIM_DATE loaded => 10 rows
+2026-06-12 15:22:01,877 | INFO | DIM_TIME loaded => 37 rows
+2026-06-12 15:22:03,562 | INFO | FACT_CRYPTO_MARKET loaded => 6176 rows
+2026-06-12 15:22:04,295 | INFO | PIPELINE SUCCESS
+2026-06-15 14:17:53,689 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-15 14:17:53,751 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-15 14:18:03,054 | INFO | Tables created
+2026-06-15 14:18:05,576 | INFO | DIM_CRYPTO loaded => 500 rows
+2026-06-15 14:18:06,899 | INFO | DIM_DATE loaded => 6 rows
+2026-06-15 14:18:08,225 | INFO | DIM_TIME loaded => 15 rows
+2026-06-15 14:18:10,007 | INFO | FACT_CRYPTO_MARKET loaded => 500 rows
+2026-06-15 14:18:10,744 | INFO | PIPELINE SUCCESS
+2026-06-15 16:19:06,605 | INFO | Snowflake Connector for Python Version: 4.6.0, Python Version: 3.12.1, Platform: Windows-11-10.0.22621-SP0
+2026-06-15 16:19:06,661 | INFO | Connecting to GLOBAL Snowflake domain
+2026-06-15 16:19:12,023 | INFO | Tables created
+2026-06-15 16:19:14,672 | INFO | DIM_CRYPTO loaded => 500 rows
+2026-06-15 16:19:16,003 | INFO | DIM_DATE loaded => 6 rows
+2026-06-15 16:19:17,442 | INFO | DIM_TIME loaded => 14 rows
+2026-06-15 16:19:18,724 | INFO | FACT_CRYPTO_MARKET loaded => 500 rows
+2026-06-15 16:19:19,476 | INFO | PIPELINE SUCCESS

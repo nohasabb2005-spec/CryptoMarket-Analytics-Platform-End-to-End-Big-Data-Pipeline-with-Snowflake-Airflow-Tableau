@@ -22,3 +22,17 @@
 2026-06-11 16:17:28,716 | INFO | Uploaded \u2192 crypto-gold/dim_time.parquet
 2026-06-11 16:17:28,750 | INFO | Uploaded \u2192 crypto-gold/fact_crypto_market.parquet
 2026-06-11 16:17:28,750 | INFO | Gold pipeline terminé avec succès 
+2026-06-12 12:01:08,617 | INFO | \U0001f680 Début Gold Pipeline
+2026-06-12 12:01:08,663 | INFO | Lecture Silver : 2026/6/12/crypto_silver_2026-06-12_12-00-54.parquet
+2026-06-12 12:01:09,292 | INFO | Shape Silver : (2014, 34)
+2026-06-12 12:01:09,491 | INFO | Gold pipeline terminé avec succès
+2026-06-15 14:17:10,931 | INFO |  Début Gold Pipeline
+2026-06-15 14:17:10,962 | INFO | Lecture Silver : 2026/6/15/crypto_silver_2026-06-15_13-08-14.parquet
+2026-06-15 14:17:11,768 | INFO | Shape Silver : (500, 34)
+2026-06-15 14:17:12,043 | INFO | Gold pipeline terminé avec succès
+2026-06-15 16:14:52,362 | INFO |  Début Gold Pipeline
+2026-06-15 16:14:52,439 | ERROR | Erreur Gold Pipeline: An error occurred (NoSuchBucket) when calling the ListObjectsV2 operation: The specified bucket does not exist
+2026-06-15 16:18:43,125 | INFO |  Début Gold Pipeline
+2026-06-15 16:18:43,158 | INFO | Lecture Silver : 2026/6/15/crypto_silver_2026-06-15_16-18-17.parquet
+2026-06-15 16:18:43,270 | INFO | Shape Silver : (500, 34)
+2026-06-15 16:18:43,528 | INFO | Gold pipeline terminé avec succès

@@ -1,0 +1,145 @@
+[2026-06-16T11:54:19.728+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-16T11:54:19.792+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_dag.build_gold_model scheduled__2026-06-15T00:00:00+00:00 [queued]>
+[2026-06-16T11:54:19.808+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_dag.build_gold_model scheduled__2026-06-15T00:00:00+00:00 [queued]>
+[2026-06-16T11:54:19.819+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 4
+[2026-06-16T11:54:19.849+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): build_gold_model> on 2026-06-15 00:00:00+00:00
+[2026-06-16T11:54:19.860+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_dag', 'build_gold_model', 'scheduled__2026-06-15T00:00:00+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/crypto_dag.py', '--cfg-path', '/tmp/tmp8lggh0d9']
+[2026-06-16T11:54:19.867+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask build_gold_model
+[2026-06-16T11:54:19.870+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=277) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-16T11:54:19.872+0000] {standard_task_runner.py:64} INFO - Started process 278 to run task
+[2026-06-16T11:54:19.969+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_dag.build_gold_model scheduled__2026-06-15T00:00:00+00:00 [running]> on host 299ec31bfee1
+[2026-06-16T11:54:20.115+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='nouhaila' AIRFLOW_CTX_DAG_ID='crypto_dag' AIRFLOW_CTX_TASK_ID='build_gold_model' AIRFLOW_CTX_EXECUTION_DATE='2026-06-15T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-15T00:00:00+00:00'
+[2026-06-16T11:54:20.117+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-16T11:54:20.149+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-16T11:54:20.150+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/gold/build_star_schema.py']
+[2026-06-16T11:54:20.163+0000] {subprocess.py:86} INFO - Output:
+[2026-06-16T11:54:28.337+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-16T11:54:28.343+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connection.py", line 203, in _new_conn
+[2026-06-16T11:54:28.345+0000] {subprocess.py:93} INFO -     sock = connection.create_connection(
+[2026-06-16T11:54:28.347+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.348+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+[2026-06-16T11:54:28.350+0000] {subprocess.py:93} INFO -     raise err
+[2026-06-16T11:54:28.351+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+[2026-06-16T11:54:28.353+0000] {subprocess.py:93} INFO -     sock.connect(sa)
+[2026-06-16T11:54:28.354+0000] {subprocess.py:93} INFO - ConnectionRefusedError: [Errno 111] Connection refused
+[2026-06-16T11:54:28.355+0000] {subprocess.py:93} INFO - 
+[2026-06-16T11:54:28.356+0000] {subprocess.py:93} INFO - The above exception was the direct cause of the following exception:
+[2026-06-16T11:54:28.358+0000] {subprocess.py:93} INFO - 
+[2026-06-16T11:54:28.359+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-16T11:54:28.360+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/httpsession.py", line 464, in send
+[2026-06-16T11:54:28.362+0000] {subprocess.py:93} INFO -     urllib_response = conn.urlopen(
+[2026-06-16T11:54:28.363+0000] {subprocess.py:93} INFO -                       ^^^^^^^^^^^^^
+[2026-06-16T11:54:28.364+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 845, in urlopen
+[2026-06-16T11:54:28.365+0000] {subprocess.py:93} INFO -     retries = retries.increment(
+[2026-06-16T11:54:28.366+0000] {subprocess.py:93} INFO -               ^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.367+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/util/retry.py", line 445, in increment
+[2026-06-16T11:54:28.370+0000] {subprocess.py:93} INFO -     raise reraise(type(error), error, _stacktrace)
+[2026-06-16T11:54:28.371+0000] {subprocess.py:93} INFO -           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.372+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/util/util.py", line 39, in reraise
+[2026-06-16T11:54:28.373+0000] {subprocess.py:93} INFO -     raise value
+[2026-06-16T11:54:28.375+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 791, in urlopen
+[2026-06-16T11:54:28.376+0000] {subprocess.py:93} INFO -     response = self._make_request(
+[2026-06-16T11:54:28.377+0000] {subprocess.py:93} INFO -                ^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.378+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connectionpool.py", line 497, in _make_request
+[2026-06-16T11:54:28.379+0000] {subprocess.py:93} INFO -     conn.request(
+[2026-06-16T11:54:28.380+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/awsrequest.py", line 96, in request
+[2026-06-16T11:54:28.381+0000] {subprocess.py:93} INFO -     rval = super().request(method, url, body, headers, *args, **kwargs)
+[2026-06-16T11:54:28.382+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.383+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connection.py", line 395, in request
+[2026-06-16T11:54:28.384+0000] {subprocess.py:93} INFO -     self.endheaders()
+[2026-06-16T11:54:28.385+0000] {subprocess.py:93} INFO -   File "/usr/local/lib/python3.12/http/client.py", line 1331, in endheaders
+[2026-06-16T11:54:28.387+0000] {subprocess.py:93} INFO -     self._send_output(message_body, encode_chunked=encode_chunked)
+[2026-06-16T11:54:28.388+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/awsrequest.py", line 123, in _send_output
+[2026-06-16T11:54:28.390+0000] {subprocess.py:93} INFO -     self.send(msg)
+[2026-06-16T11:54:28.390+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/awsrequest.py", line 223, in send
+[2026-06-16T11:54:28.391+0000] {subprocess.py:93} INFO -     return super().send(str)
+[2026-06-16T11:54:28.392+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.393+0000] {subprocess.py:93} INFO -   File "/usr/local/lib/python3.12/http/client.py", line 1035, in send
+[2026-06-16T11:54:28.394+0000] {subprocess.py:93} INFO -     self.connect()
+[2026-06-16T11:54:28.395+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connection.py", line 243, in connect
+[2026-06-16T11:54:28.396+0000] {subprocess.py:93} INFO -     self.sock = self._new_conn()
+[2026-06-16T11:54:28.397+0000] {subprocess.py:93} INFO -                 ^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.398+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/urllib3/connection.py", line 218, in _new_conn
+[2026-06-16T11:54:28.400+0000] {subprocess.py:93} INFO -     raise NewConnectionError(
+[2026-06-16T11:54:28.401+0000] {subprocess.py:93} INFO - urllib3.exceptions.NewConnectionError: <botocore.awsrequest.AWSHTTPConnection object at 0x7fac95778950>: Failed to establish a new connection: [Errno 111] Connection refused
+[2026-06-16T11:54:28.402+0000] {subprocess.py:93} INFO - 
+[2026-06-16T11:54:28.403+0000] {subprocess.py:93} INFO - During handling of the above exception, another exception occurred:
+[2026-06-16T11:54:28.405+0000] {subprocess.py:93} INFO - 
+[2026-06-16T11:54:28.406+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-06-16T11:54:28.407+0000] {subprocess.py:93} INFO -   File "/opt/***/src/gold/build_star_schema.py", line 49, in <module>
+[2026-06-16T11:54:28.408+0000] {subprocess.py:93} INFO -     response = s3.list_objects_v2(Bucket=bucket_silver)
+[2026-06-16T11:54:28.409+0000] {subprocess.py:93} INFO -                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.411+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/client.py", line 565, in _api_call
+[2026-06-16T11:54:28.412+0000] {subprocess.py:93} INFO -     return self._make_api_call(operation_name, kwargs)
+[2026-06-16T11:54:28.413+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.414+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/client.py", line 1001, in _make_api_call
+[2026-06-16T11:54:28.415+0000] {subprocess.py:93} INFO -     http, parsed_response = self._make_request(
+[2026-06-16T11:54:28.416+0000] {subprocess.py:93} INFO -                             ^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.418+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/client.py", line 1027, in _make_request
+[2026-06-16T11:54:28.419+0000] {subprocess.py:93} INFO -     return self._endpoint.make_request(operation_model, request_dict)
+[2026-06-16T11:54:28.420+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.421+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 119, in make_request
+[2026-06-16T11:54:28.422+0000] {subprocess.py:93} INFO -     return self._send_request(request_dict, operation_model)
+[2026-06-16T11:54:28.423+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.424+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 202, in _send_request
+[2026-06-16T11:54:28.425+0000] {subprocess.py:93} INFO -     while self._needs_retry(
+[2026-06-16T11:54:28.426+0000] {subprocess.py:93} INFO -           ^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.427+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 354, in _needs_retry
+[2026-06-16T11:54:28.428+0000] {subprocess.py:93} INFO -     responses = self._event_emitter.emit(
+[2026-06-16T11:54:28.429+0000] {subprocess.py:93} INFO -                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.430+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/hooks.py", line 412, in emit
+[2026-06-16T11:54:28.431+0000] {subprocess.py:93} INFO -     return self._emitter.emit(aliased_event_name, **kwargs)
+[2026-06-16T11:54:28.432+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.433+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/hooks.py", line 256, in emit
+[2026-06-16T11:54:28.434+0000] {subprocess.py:93} INFO -     return self._emit(event_name, kwargs)
+[2026-06-16T11:54:28.436+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.437+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/hooks.py", line 239, in _emit
+[2026-06-16T11:54:28.439+0000] {subprocess.py:93} INFO -     response = handler(**kwargs)
+[2026-06-16T11:54:28.441+0000] {subprocess.py:93} INFO -                ^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.442+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/retryhandler.py", line 207, in __call__
+[2026-06-16T11:54:28.443+0000] {subprocess.py:93} INFO -     if self._checker(**checker_kwargs):
+[2026-06-16T11:54:28.444+0000] {subprocess.py:93} INFO -        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.445+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/retryhandler.py", line 284, in __call__
+[2026-06-16T11:54:28.446+0000] {subprocess.py:93} INFO -     should_retry = self._should_retry(
+[2026-06-16T11:54:28.447+0000] {subprocess.py:93} INFO -                    ^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.448+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/retryhandler.py", line 320, in _should_retry
+[2026-06-16T11:54:28.450+0000] {subprocess.py:93} INFO -     return self._checker(attempt_number, response, caught_exception)
+[2026-06-16T11:54:28.451+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.452+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/retryhandler.py", line 363, in __call__
+[2026-06-16T11:54:28.454+0000] {subprocess.py:93} INFO -     checker_response = checker(
+[2026-06-16T11:54:28.455+0000] {subprocess.py:93} INFO -                        ^^^^^^^^
+[2026-06-16T11:54:28.456+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/retryhandler.py", line 247, in __call__
+[2026-06-16T11:54:28.458+0000] {subprocess.py:93} INFO -     return self._check_caught_exception(
+[2026-06-16T11:54:28.459+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.459+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/retryhandler.py", line 416, in _check_caught_exception
+[2026-06-16T11:54:28.461+0000] {subprocess.py:93} INFO -     raise caught_exception
+[2026-06-16T11:54:28.462+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 281, in _do_get_response
+[2026-06-16T11:54:28.463+0000] {subprocess.py:93} INFO -     http_response = self._send(request)
+[2026-06-16T11:54:28.464+0000] {subprocess.py:93} INFO -                     ^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.464+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/endpoint.py", line 377, in _send
+[2026-06-16T11:54:28.465+0000] {subprocess.py:93} INFO -     return self.http_session.send(request)
+[2026-06-16T11:54:28.466+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-16T11:54:28.467+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.12/site-packages/botocore/httpsession.py", line 493, in send
+[2026-06-16T11:54:28.469+0000] {subprocess.py:93} INFO -     raise EndpointConnectionError(endpoint_url=request.url, error=e)
+[2026-06-16T11:54:28.470+0000] {subprocess.py:93} INFO - botocore.exceptions.EndpointConnectionError: Could not connect to the endpoint URL: "http://localhost:9000/crypto-silver?list-type=2&encoding-type=url"
+[2026-06-16T11:54:28.632+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-16T11:54:28.634+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-16T11:54:28.658+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-16T11:54:28.668+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=crypto_dag, task_id=build_gold_model, run_id=scheduled__2026-06-15T00:00:00+00:00, execution_date=20260615T000000, start_date=20260616T115419, end_date=20260616T115428
+[2026-06-16T11:54:28.706+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 10 for task build_gold_model (Bash command failed. The command returned a non-zero exit code 1.; 278)
+[2026-06-16T11:54:28.723+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-06-16T11:54:28.809+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-16T11:54:28.814+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
