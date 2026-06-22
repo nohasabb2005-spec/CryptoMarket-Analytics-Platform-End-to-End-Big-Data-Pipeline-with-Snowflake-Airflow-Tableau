@@ -1,0 +1,21 @@
+[2026-06-20T18:52:58.361+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-20T18:52:58.463+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_dag.build_gold_model scheduled__2026-06-18T00:00:00+00:00 [queued]>
+[2026-06-20T18:52:58.478+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_dag.build_gold_model scheduled__2026-06-18T00:00:00+00:00 [queued]>
+[2026-06-20T18:52:58.479+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 4
+[2026-06-20T18:52:58.508+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): build_gold_model> on 2026-06-18 00:00:00+00:00
+[2026-06-20T18:52:58.525+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_dag', 'build_gold_model', 'scheduled__2026-06-18T00:00:00+00:00', '--job-id', '62', '--raw', '--subdir', 'DAGS_FOLDER/crypto_dag.py', '--cfg-path', '/tmp/tmpfbh20qi7']
+[2026-06-20T18:52:58.532+0000] {standard_task_runner.py:91} INFO - Job 62: Subtask build_gold_model
+[2026-06-20T18:52:58.534+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=6764) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-20T18:52:58.536+0000] {standard_task_runner.py:64} INFO - Started process 6767 to run task
+[2026-06-20T18:52:58.620+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_dag.build_gold_model scheduled__2026-06-18T00:00:00+00:00 [running]> on host 6e5cbbc007f3
+[2026-06-20T18:52:58.808+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='nouhaila' AIRFLOW_CTX_DAG_ID='crypto_dag' AIRFLOW_CTX_TASK_ID='build_gold_model' AIRFLOW_CTX_EXECUTION_DATE='2026-06-18T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-18T00:00:00+00:00'
+[2026-06-20T18:52:58.812+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-20T18:52:58.833+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-20T18:52:58.835+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/gold/build_star_schema.py']
+[2026-06-20T18:52:58.850+0000] {subprocess.py:86} INFO - Output:
+[2026-06-20T18:53:02.367+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-20T18:53:02.369+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-20T18:53:02.422+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=crypto_dag, task_id=build_gold_model, run_id=scheduled__2026-06-18T00:00:00+00:00, execution_date=20260618T000000, start_date=20260620T185258, end_date=20260620T185302
+[2026-06-20T18:53:02.492+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-06-20T18:53:02.557+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-20T18:53:02.563+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

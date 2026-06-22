@@ -1,0 +1,29 @@
+[2026-06-20T18:59:15.736+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-20T18:59:15.945+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_dag.load_snowflake manual__2026-06-20T18:58:18.139090+00:00 [queued]>
+[2026-06-20T18:59:15.993+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_dag.load_snowflake manual__2026-06-20T18:58:18.139090+00:00 [queued]>
+[2026-06-20T18:59:16.010+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 4
+[2026-06-20T18:59:16.140+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_snowflake> on 2026-06-20 18:58:18.139090+00:00
+[2026-06-20T18:59:16.188+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=6984) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-20T18:59:16.190+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'crypto_dag', 'load_snowflake', 'manual__2026-06-20T18:58:18.139090+00:00', '--job-id', '72', '--raw', '--subdir', 'DAGS_FOLDER/crypto_dag.py', '--cfg-path', '/tmp/tmpc7zpa56v']
+[2026-06-20T18:59:16.219+0000] {standard_task_runner.py:64} INFO - Started process 6985 to run task
+[2026-06-20T18:59:16.228+0000] {standard_task_runner.py:91} INFO - Job 72: Subtask load_snowflake
+[2026-06-20T18:59:16.438+0000] {task_command.py:426} INFO - Running <TaskInstance: crypto_dag.load_snowflake manual__2026-06-20T18:58:18.139090+00:00 [running]> on host 6e5cbbc007f3
+[2026-06-20T18:59:16.739+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='nouhaila' AIRFLOW_CTX_DAG_ID='crypto_dag' AIRFLOW_CTX_TASK_ID='load_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-06-20T18:58:18.139090+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-20T18:58:18.139090+00:00'
+[2026-06-20T18:59:16.741+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-20T18:59:16.780+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-20T18:59:16.783+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/warehouse/load_snowflake.py']
+[2026-06-20T18:59:16.801+0000] {subprocess.py:86} INFO - Output:
+[2026-06-20T18:59:39.447+0000] {subprocess.py:93} INFO - DIM_CRYPTO => 2471 rows
+[2026-06-20T18:59:39.448+0000] {subprocess.py:93} INFO - DIM_DATE => 8 rows
+[2026-06-20T18:59:39.450+0000] {subprocess.py:93} INFO - DIM_TIME => 64 rows
+[2026-06-20T18:59:39.451+0000] {subprocess.py:93} INFO - FACT_CRYPTO_MARKET => 16944 rows
+[2026-06-20T18:59:39.452+0000] {subprocess.py:93} INFO - DIM_CRYPTO => 2471
+[2026-06-20T18:59:39.454+0000] {subprocess.py:93} INFO - DIM_DATE => 8
+[2026-06-20T18:59:39.456+0000] {subprocess.py:93} INFO - DIM_TIME => 64
+[2026-06-20T18:59:39.461+0000] {subprocess.py:93} INFO - FACT_CRYPTO_MARKET => 16944
+[2026-06-20T18:59:39.745+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-20T18:59:39.748+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-20T18:59:39.798+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=crypto_dag, task_id=load_snowflake, run_id=manual__2026-06-20T18:58:18.139090+00:00, execution_date=20260620T185818, start_date=20260620T185915, end_date=20260620T185939
+[2026-06-20T18:59:39.828+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-06-20T18:59:39.855+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-20T18:59:39.858+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

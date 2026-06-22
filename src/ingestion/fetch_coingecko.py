@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 
 # =========================
 # 1. CHARGER .ENV
-# =========================
+
 load_dotenv()
 
 endpoint = os.getenv("MINIO_ENDPOINT")
@@ -20,7 +20,7 @@ url = os.getenv("COINGECKO_URL")
 
 # =========================
 # 2. LOGGING
-# =========================
+
 os.makedirs("logs", exist_ok=True)
 
 logging.basicConfig(
@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 
 # =========================
 # 3. CONFIG MINIO
-# =========================
+
 client = Minio(
     endpoint,
     access_key=access_key,
@@ -44,7 +44,7 @@ client = Minio(
 
 # =========================
 # 4. COLLECTE API (5 PAGES)
-# =========================
+
 all_data = []
 
 for page in range(1, 6):
@@ -83,7 +83,7 @@ for page in range(1, 6):
 
 # =========================
 # 5. SAUVEGARDE BRONZE LOCAL
-# =========================
+
 timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 file_name = f"crypto_raw_{timestamp}.json"
 
@@ -95,9 +95,8 @@ with open(file_path, "w", encoding="utf-8") as f:
 
 logger.info(f"Fichier Bronze créé : {file_path}")
 
-# =========================
 # 6. UPLOAD MINIO
-# =========================
+
 try:
     if not client.bucket_exists(bucket_name):
         client.make_bucket(bucket_name)
